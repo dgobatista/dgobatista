@@ -45,7 +45,6 @@ Claude Code, Cursor, LangChain, Make, Zapier, Typebot, pgvector, Jira, Notion, P
 | Digital Product Management | University of Virginia (Darden) |
 | Oracle Cloud Data Management Foundations Associate | Oracle |
 | Product Management · Product Analytics | PM3 |
-| Prevenção à lavagem de dinheiro e ao financiamento do terrorismo | Enap |
 | Liderança para o Futuro (programa para executivos) | ESPM |
 
 <details>
@@ -90,7 +89,6 @@ Over 13 years in technology, from IT support to leading product and technology, 
 | Digital Product Management | University of Virginia (Darden) |
 | Oracle Cloud Data Management Foundations Associate | Oracle |
 | Product Management · Product Analytics | PM3 |
-| Anti-Money Laundering and Counter-Terrorist Financing | Enap |
 | Leadership for the Future (executive program) | ESPM |
 
 </details>
