@@ -9,7 +9,7 @@ Mais de 13 anos em tecnologia, do suporte à liderança de produto e tecnologia.
 
 | Área | Principais |
 | --- | --- |
-| IA | LLMs (OpenAI, Claude, Gemini), agentes de IA, MCP, RAG, n8n |
+| IA | LLMs (OpenAI, Claude, Gemini), orquestração multiagente, agentes de IA, MCP, RAG |
 | Produto | Discovery, roadmap, product analytics, Scrum, Figma |
 | SEO e GEO | SEO técnico, Google Search Console, Semrush, dados estruturados (schema.org), GEO / llms.txt |
 | iGaming | Operação regulada (SPA/MF), apostas esportivas e cassino, pagamentos via Pix, CRM e retenção |
@@ -24,7 +24,7 @@ Mais de 13 anos em tecnologia, do suporte à liderança de produto e tecnologia.
 
 <br />
 
-Claude Code, Cursor, LangChain, Make, Zapier, Typebot, pgvector, Jira, Notion, Power BI, Looker Studio, Grafana, Mixpanel, Hotjar, Tag Manager, MySQL, MongoDB, Google Cloud, Vercel, GitHub Actions, Zabbix, Nagios, Sentry, RabbitMQ, WebSockets, Python, APIs REST e webhooks.
+Claude Code, Cursor, LangChain, n8n, Make, Zapier, Typebot, pgvector, Jira, Notion, Power BI, Looker Studio, Grafana, Mixpanel, Hotjar, Tag Manager, MySQL, MongoDB, Google Cloud, Vercel, GitHub Actions, Zabbix, Nagios, Sentry, RabbitMQ, WebSockets, Python, APIs REST e webhooks.
 
 </details>
 
@@ -60,7 +60,7 @@ Over 13 years in technology, from IT support to leading product and technology, 
 
 | Area | Core skills |
 | --- | --- |
-| AI | LLMs (OpenAI, Claude, Gemini), AI agents, MCP, RAG, n8n |
+| AI | LLMs (OpenAI, Claude, Gemini), multi-agent orchestration, AI agents, MCP, RAG |
 | Product | Discovery, roadmap, product analytics, Scrum, Figma |
 | SEO & GEO | Technical SEO, Google Search Console, Semrush, structured data (schema.org), GEO / llms.txt |
 | iGaming | Regulated operations (SPA/MF), sportsbook and casino, Pix payments, CRM and retention |
@@ -70,7 +70,7 @@ Over 13 years in technology, from IT support to leading product and technology, 
 | Development | TypeScript, Node.js, React, Next.js, PHP (Laravel) |
 | Cache & queues | Redis, BullMQ |
 
-**Also worked with:** Claude Code, Cursor, LangChain, Make, Zapier, Typebot, pgvector, Jira, Notion, Power BI, Looker Studio, Grafana, Mixpanel, Hotjar, Tag Manager, MySQL, MongoDB, Google Cloud, Vercel, GitHub Actions, Zabbix, Nagios, Sentry, RabbitMQ, WebSockets, Python, REST APIs and webhooks.
+**Also worked with:** Claude Code, Cursor, LangChain, n8n, Make, Zapier, Typebot, pgvector, Jira, Notion, Power BI, Looker Studio, Grafana, Mixpanel, Hotjar, Tag Manager, MySQL, MongoDB, Google Cloud, Vercel, GitHub Actions, Zabbix, Nagios, Sentry, RabbitMQ, WebSockets, Python, REST APIs and webhooks.
 
 #### Projects
 
