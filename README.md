@@ -11,20 +11,24 @@ Mais de 13 anos em tecnologia, do suporte à liderança de produto e tecnologia.
 | --- | --- |
 | IA | LLMs (OpenAI, Claude, Gemini), orquestração multiagente, agentes de IA, MCP, RAG |
 | Produto | Discovery, roadmap, product analytics, Scrum, Figma |
+| Liderança e gestão | Liderança de times de produto e tecnologia, gestão de fornecedores, orçamento de TI, OKRs |
+| iGaming | Operação regulada (SPA/MF), odds pré-jogo e ao vivo, cassino, bônus, torneios e afiliados, CRM (Smartico) |
+| Compliance e risco | PLD/FT, KYC, reconhecimento facial, jogo responsável, prevenção a fraude e abuso de bônus |
+| Pagamentos | Pix, Mercado Pago, Asaas, Stripe, Pagar.me, conciliação financeira |
+| Dados | SQL, PostgreSQL, Oracle, BigQuery, Tableau, Metabase, Google Analytics 4 |
+| Mensageria e orquestração | Kafka, Airflow, Redis, BullMQ, WebSocket (Socket.IO) |
+| Desenvolvimento | Python, TypeScript, Node.js, React, Next.js, React Native (Expo), PHP (Laravel) |
+| Cloud e DevOps | AWS, Cloudflare, Docker, Terraform, CI/CD (GitHub Actions, GitLab CI), Vercel, Linux |
+| Segurança | OWASP, pentest, WAF (Cloudflare), OAuth 2.1, JWT, SSO, 2FA, LGPD |
+| Integrações | WhatsApp, Telegram, Salesforce, RD Station, Google Sheets API, webhooks, APIs REST |
 | SEO e GEO | SEO técnico, Google Search Console, Semrush, dados estruturados (schema.org), GEO / llms.txt |
-| iGaming | Operação regulada (SPA/MF), apostas esportivas e cassino, pagamentos via Pix, CRM e retenção |
-| Compliance e risco | PLD/FT, KYC, jogo responsável, prevenção a fraude, LGPD |
-| Dados | SQL, PostgreSQL, Oracle, Metabase, Google Analytics 4 |
-| Cloud e infra | AWS, Cloudflare, Docker, Linux, Nginx |
-| Desenvolvimento | TypeScript, Node.js, React, Next.js, PHP (Laravel) |
-| Cache e filas | Redis, BullMQ |
 
 <details>
 <summary>Também já trabalhei com</summary>
 
 <br />
 
-Claude Code, Cursor, LangChain, n8n, Make, Zapier, Typebot, pgvector, Jira, Notion, Power BI, Looker Studio, Grafana, Mixpanel, Hotjar, Tag Manager, MySQL, MongoDB, Google Cloud, Vercel, GitHub Actions, Zabbix, Nagios, Sentry, RabbitMQ, WebSockets, Python, APIs REST e webhooks.
+Claude Code, Cursor, LangChain, n8n, Make, Zapier, Typebot, pgvector, Jira, Notion, Power BI, Looker Studio, Grafana, Mixpanel, Hotjar, Tag Manager, MySQL, MongoDB, Google Cloud, Nginx, Zabbix, Nagios, Sentry, RabbitMQ, C#, Java, Ruby, Astro, raspagem de dados e integrações por e-mail (IMAP/SMTP).
 
 </details>
 
@@ -62,15 +66,19 @@ Over 13 years in technology, from IT support to leading product and technology, 
 | --- | --- |
 | AI | LLMs (OpenAI, Claude, Gemini), multi-agent orchestration, AI agents, MCP, RAG |
 | Product | Discovery, roadmap, product analytics, Scrum, Figma |
+| Leadership & management | Leading product and technology teams, vendor management, IT budgeting, OKRs |
+| iGaming | Regulated operations (SPA/MF), pre-match and live odds, casino, bonuses, tournaments and affiliates, CRM (Smartico) |
+| Compliance & risk | AML/CFT, KYC, facial recognition, responsible gambling, fraud and bonus abuse prevention |
+| Payments | Pix, Mercado Pago, Asaas, Stripe, Pagar.me, financial reconciliation |
+| Data | SQL, PostgreSQL, Oracle, BigQuery, Tableau, Metabase, Google Analytics 4 |
+| Messaging & orchestration | Kafka, Airflow, Redis, BullMQ, WebSocket (Socket.IO) |
+| Development | Python, TypeScript, Node.js, React, Next.js, React Native (Expo), PHP (Laravel) |
+| Cloud & DevOps | AWS, Cloudflare, Docker, Terraform, CI/CD (GitHub Actions, GitLab CI), Vercel, Linux |
+| Security | OWASP, pentesting, WAF (Cloudflare), OAuth 2.1, JWT, SSO, 2FA, LGPD (Brazilian GDPR) |
+| Integrations | WhatsApp, Telegram, Salesforce, RD Station, Google Sheets API, webhooks, REST APIs |
 | SEO & GEO | Technical SEO, Google Search Console, Semrush, structured data (schema.org), GEO / llms.txt |
-| iGaming | Regulated operations (SPA/MF), sportsbook and casino, Pix payments, CRM and retention |
-| Compliance & risk | AML/CFT, KYC, responsible gambling, fraud prevention, LGPD (Brazilian GDPR) |
-| Data | SQL, PostgreSQL, Oracle, Metabase, Google Analytics 4 |
-| Cloud & infra | AWS, Cloudflare, Docker, Linux, Nginx |
-| Development | TypeScript, Node.js, React, Next.js, PHP (Laravel) |
-| Cache & queues | Redis, BullMQ |
 
-**Also worked with:** Claude Code, Cursor, LangChain, n8n, Make, Zapier, Typebot, pgvector, Jira, Notion, Power BI, Looker Studio, Grafana, Mixpanel, Hotjar, Tag Manager, MySQL, MongoDB, Google Cloud, Vercel, GitHub Actions, Zabbix, Nagios, Sentry, RabbitMQ, WebSockets, Python, REST APIs and webhooks.
+**Also worked with:** Claude Code, Cursor, LangChain, n8n, Make, Zapier, Typebot, pgvector, Jira, Notion, Power BI, Looker Studio, Grafana, Mixpanel, Hotjar, Tag Manager, MySQL, MongoDB, Google Cloud, Nginx, Zabbix, Nagios, Sentry, RabbitMQ, C#, Java, Ruby, Astro, web scraping and email integrations (IMAP/SMTP).
 
 #### Projects
 
